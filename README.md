@@ -6,6 +6,19 @@ GoPrint — сервер печати и сканирования для Linux. 
 
 ![Отправка документа и выбор принтера по умолчанию](docs/images/overview-print.png)
 
+## GoPrint для Android
+
+[Скачать APK 0.1.0](https://github.com/rkislov/goPrint/releases/download/v0.2.0-beta.8/GoPrint-Android-0.1.0.apk) · [Инструкция со скриншотами](docs/USER.md#goprint-для-android) · [Исходники и сборка](android/)
+
+На Android 8.0 и новее можно отправить файл с телефона, проверить очередь, выпустить задания Follow Me по QR-коду на МФУ и сохранить скан. Для входа нужен HTTPS-адрес сервера GoPrint и доступ к сети организации или VPN.
+
+<p>
+  <img src="docs/images/android-connect.png" width="23%" alt="Подключение">
+  <img src="docs/images/android-queue.png" width="23%" alt="Очередь печати">
+  <img src="docs/images/android-qr.png" width="23%" alt="Выпуск по QR-коду">
+  <img src="docs/images/android-scans.png" width="23%" alt="Входящие сканы">
+</p>
+
 ## Возможности
 
 - **Печать.** IPP/IPPS, Socket/JetDirect и SMB3, автоматическая обработка через PPD и фильтры, Follow Me, печать через доверенный почтовый шлюз. Пользователь выбирает бумагу, цвет, дуплекс и личный принтер по умолчанию.

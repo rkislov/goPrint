@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#F5F8F6">
+    <ScrollView android:id="@+id/setup" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingHorizontal="26dp" android:paddingVertical="36dp">
+            <ImageView android:layout_width="54dp" android:layout_height="54dp" android:src="@drawable/logo" android:contentDescription="GoPrint"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+                android:text="GoPrint" android:textColor="#123E31" android:textStyle="bold" android:textSize="34sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:text="Подключитесь к серверу организации, чтобы отправлять документы на печать и получать сканы."
+                android:textColor="#465E56" android:textSize="16sp" android:lineSpacingExtra="3dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="34dp"
+                android:text="Адрес сервера" android:labelFor="@id/address" android:textStyle="bold" android:textColor="#173B30" android:textSize="15sp"/>
+            <EditText android:id="@+id/address" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:padding="16dp" android:background="@drawable/field" android:textSize="16sp"
+                android:hint="https://print.example.org" android:inputType="textUri" android:imeOptions="actionGo" android:singleLine="true"/>
+            <TextView android:id="@+id/error" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                android:textColor="#A22A1C" android:accessibilityLiveRegion="polite" android:visibility="gone"/>
+            <Button android:id="@+id/connect" android:layout_width="match_parent" android:layout_height="54dp"
+                android:layout_marginTop="18dp" android:text="Подключиться" android:textColor="#FFFFFF" android:backgroundTint="#17654B" android:textAllCaps="false" android:textSize="16sp"/>
+            <Button android:id="@+id/setupQr" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="10dp"
+                android:background="@drawable/field" android:text="Сканировать QR-код МФУ" android:textColor="#17654B" android:textAllCaps="false" android:textSize="16sp"/>
+            <Space android:layout_width="1dp" android:layout_height="32dp" android:layout_weight="1"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Работает на GoPrint"
+                android:textColor="#51695F" android:gravity="center" android:textSize="13sp"/>
+        </LinearLayout>
+    </ScrollView>
+    <WebView android:id="@+id/portal" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:visibility="gone"/>
+    <LinearLayout android:id="@+id/bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" android:gravity="center">
+        <Button android:id="@+id/reload" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="52dp" android:text="Обновить" android:textAllCaps="false"/>
+        <Button android:id="@+id/qr" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="52dp" android:text="QR-код" android:textAllCaps="false"/>
+        <Button android:id="@+id/disconnect" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="52dp" android:text="Сервер" android:textAllCaps="false"/>
+    </LinearLayout>
+</LinearLayout>

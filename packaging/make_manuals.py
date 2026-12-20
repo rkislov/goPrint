@@ -82,6 +82,7 @@ def render(source,target):
    caption,path=image.groups();p=source.parent/path
    with PILImage.open(p) as im: iw,ih=im.size
    max_height=240 if p.name=='18-sso-keytab.png' else 200 if p.name=='12-katusha.jpg' else 310
+   if p.name.startswith("android-"): max_height=440
    scale=min(507/iw,max_height/ih)
    img=Image(str(p),width=iw*scale,height=ih*scale);img.hAlign='LEFT'
    story.append(KeepTogether([img,Spacer(1,6),Paragraph(escape(caption)+'. Демонстрационный стенд.',styles['caption'])]));continue

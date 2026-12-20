@@ -1,0 +1,23 @@
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'com.android.tools.build:gradle:9.0.1' }
+}
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'ru.goprint.mobile'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'ru.goprint.mobile'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '0.1.0'
+    }
+    buildTypes {
+        debug { applicationIdSuffix '.debug' }
+    }
+}
+dependencies {
+    implementation 'com.google.zxing:core:3.5.3'
+}
